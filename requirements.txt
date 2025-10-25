@@ -1,0 +1,33 @@
+# Python dependencies for SQL Learning Pipeline
+# Install with: pip install -r requirements.txt
+
+# Core data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Database connectivity
+psycopg2-binary>=2.9.5
+SQLAlchemy>=2.0.0
+
+# Airflow (already included in Docker image, but listed for reference)
+# apache-airflow==2.8.1
+# apache-airflow-providers-postgres>=5.7.0
+
+# Data visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Excel support
+openpyxl>=3.1.0
+xlrd>=2.0.1
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+
+# Development tools
+jupyter>=1.0.0
+ipython>=8.12.0
+
+# Testing
+pytest>=7.3.0
